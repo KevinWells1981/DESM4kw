@@ -1,0 +1,13 @@
+# ds 
+tory Setup
+
+| Description |
+-|-------------|
+clone itory-url>` | local copy of epository |   ository he older |
+it ` | Shows nfigured ote ries ample:`bash
+one git@github.Wells1981/SM4kw.git
+```
+hecking us
+d | Description -----|-------------|
+| git | current status of files in the repository |
+| `git log` splays t 
